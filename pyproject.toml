@@ -1,0 +1,26 @@
+[project]
+name = "tidb-test"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "pymysql>=1.1.2",
+    "python-dotenv>=1.2.1",
+]
+
+[tool.ruff]
+# 対象ファイルの拡張子
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.format]
+# フォーマッターの設定
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.8",
+]
